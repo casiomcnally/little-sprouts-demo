@@ -1,0 +1,132 @@
+Little Sprout Play animal feeding sounds
+Build 16
+
+Each clip is bundled in the app so feeding works offline. Clips were trimmed,
+faded, and leveled for short toddler playback. The Pixabay Content License
+allows free use, including in a distributed app, without requiring attribution.
+Creators are listed because Pixabay shows them. License summary:
+https://pixabay.com/service/license-summary/
+Full license: https://pixabay.com/service/license/
+
+Pets and farm hens
+
+- puppy / Barnaby bark
+  File: puppy.m4a
+  Sound: Dog Bark Stock Sound Effect
+  Creator: DRAGON-STUDIO
+  Source: https://pixabay.com/sound-effects/nature-dog-bark-stock-sound-effect-472384/
+  License: Pixabay Content License
+
+- kitty / Whiskers meow
+  File: kitty.m4a
+  Sound: Cat Meow
+  Creator: DRAGON-STUDIO
+  Source: https://pixabay.com/sound-effects/nature-cat-meow-401729/
+  License: Pixabay Content License
+
+- bunny / Clover rabbit sounds
+  File: bunny.m4a
+  Sound: Rabbit sounds
+  Creator: u_51wf53qyw2
+  Source: https://pixabay.com/sound-effects/nature-rabbit-sounds-358172/
+  License: Pixabay Content License
+
+- turtle / Shelly
+  File: turtle.m4a
+  Sound: PRVU Creature Noise 2
+  Creator: alittlebeast105
+  Source: https://pixabay.com/sound-effects/film-special-effects-prvu-creature-noise-2-427479/
+  License: Pixabay Content License
+  Note: Pixabay describes this clip as a turtle sound effect. A field recording
+  of a turtle was not available on Pixabay.
+
+- duck / Puddles quack
+  File: duck.m4a
+  Sound: Duck Quack
+  Creator: iedurodrigues
+  Source: https://pixabay.com/sound-effects/nature-duck-quack-112941/
+  License: Pixabay Content License
+
+- piglet / Pip oink
+  File: piglet.m4a
+  Sound: oink
+  Creator: krzpia (Freesound), published on Pixabay by freesound_community
+  Source: https://pixabay.com/sound-effects/nature-oink-40664/
+  License: Pixabay Content License
+
+- pony / Maple neigh
+  File: pony.m4a
+  Sound: Gentle Horse Neigh 1
+  Creator: DRAGON-STUDIO
+  Source: https://pixabay.com/sound-effects/nature-gentle-horse-neigh-1-499655/
+  License: Pixabay Content License
+
+- goat / Daisy bleat
+  File: goat.m4a
+  Sound: Goat Baa
+  Creator: DRAGON-STUDIO
+  Source: https://pixabay.com/sound-effects/nature-goat-baa-390303/
+  License: Pixabay Content License
+
+- cow / Bella moo
+  File: cow.m4a
+  Sound: Cow Moo
+  Creator: DRAGON-STUDIO
+  Source: https://pixabay.com/sound-effects/nature-cow-moo-390282/
+  License: Pixabay Content License
+
+- sheep / Woolly baa
+  File: sheep.m4a
+  Sound: Sheep Bleat
+  Creator: Universfield
+  Source: https://pixabay.com/sound-effects/nature-sheep-bleat-122256/
+  License: Pixabay Content License
+
+- elephant / Ellie trumpet
+  File: elephant.m4a
+  Sound: Elephant Trumpeting
+  Creator: DRAGON-STUDIO
+  Source: https://pixabay.com/sound-effects/nature-elephant-trumpeting-494313/
+  License: Pixabay Content License
+
+- giraffe / Gina grunt
+  File: giraffe.m4a
+  Sound: Jerapah
+  Creator: SondangSirait419
+  Source: https://pixabay.com/sound-effects/nature-jerapah-220059/
+  License: Pixabay Content License
+
+- zebra / Zara whinny
+  File: zebra.m4a
+  Sound: Zebra whinnying
+  Creator: cartoon_music
+  Source: https://pixabay.com/sound-effects/film-special-effects-zebra-whinnying-555100/
+  License: Pixabay Content License
+
+- hippo / Holly
+  File: hippo.m4a
+  Sound: hippos
+  Creator: toadie (Freesound), published on Pixabay by freesound_community
+  Source: https://pixabay.com/sound-effects/nature-hippos-33576/
+  License: Pixabay Content License
+
+- monkey / Momo chatter
+  File: monkey.m4a
+  Sound: monkey
+  Creator: u_zpj3vbdres
+  Source: https://pixabay.com/sound-effects/nature-monkey-128368/
+  License: Pixabay Content License
+
+- parrot / Polly macaw call
+  File: parrot.m4a
+  Sound: Macaw Sound
+  Creator: DRAGON-STUDIO
+  Source: https://pixabay.com/sound-effects/nature-macaw-sound-382721/
+  License: Pixabay Content License
+
+- farm hens cluck
+  File: hen.m4a
+  Sound: Chicken Sounds
+  Creator: DRAGON-STUDIO
+  Source: https://pixabay.com/sound-effects/nature-chicken-sounds-487676/
+  License: Pixabay Content License

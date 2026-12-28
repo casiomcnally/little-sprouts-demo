@@ -1,0 +1,25 @@
+{
+  "name": "Little Sprouts",
+  "short_name": "Little Sprouts",
+  "description": "A cozy Little Sprouts play, books, and sleep demo.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7ECD6",
+  "theme_color": "#7A9A6A",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,881 @@
+{
+  "subjectCutouts": [
+    "sprout_buddy.png",
+    "bear.png",
+    "bunny.png",
+    "cow.png",
+    "duck.png",
+    "elephant.png",
+    "frog.png",
+    "giraffe.png",
+    "lion.png",
+    "monkey.png",
+    "pig.png",
+    "sheep.png",
+    "turtle.png",
+    "whale.png",
+    "dolphin.png",
+    "fish.png",
+    "octopus.png",
+    "crab.png",
+    "starfish.png",
+    "butterfly.png",
+    "bee.png",
+    "ladybug.png",
+    "dino.png",
+    "apple.png",
+    "banana.png",
+    "carrot.png",
+    "strawberry.png",
+    "cupcake.png",
+    "sun.png",
+    "moon.png",
+    "star.png",
+    "rocket.png",
+    "car.png",
+    "bus.png",
+    "train.png",
+    "boat.png",
+    "tractor.png",
+    "ball.png",
+    "flower.png",
+    "sunflower.png",
+    "tree.png",
+    "teddy.png",
+    "ant.png",
+    "hippo.png",
+    "zebra.png"
+  ],
+  "foodCutouts": [
+    "apple.png",
+    "banana.png",
+    "berry.png",
+    "carrot.png",
+    "corn.png",
+    "egg.png",
+    "fish.png",
+    "grape.png",
+    "hay.png",
+    "heart_cookie.png",
+    "kibble.png",
+    "leaf.png",
+    "muffins.png",
+    "oatmeal.png",
+    "orange.png"
+  ],
+  "animalSounds": [
+    "SOUND_SOURCES.txt",
+    "bunny.m4a",
+    "cow.m4a",
+    "duck.m4a",
+    "elephant.m4a",
+    "giraffe.m4a",
+    "goat.m4a",
+    "hen.m4a",
+    "hippo.m4a",
+    "kitty.m4a",
+    "monkey.m4a",
+    "parrot.m4a",
+    "piglet.m4a",
+    "pony.m4a",
+    "puppy.m4a",
+    "sheep.m4a",
+    "turtle.m4a",
+    "zebra.m4a"
+  ],
+  "sleepyMusic": [
+    {
+      "file": "song_01_a.m4a",
+      "title": "Starlight Music Box"
+    },
+    {
+      "file": "song_02_a.m4a",
+      "title": "Warm Felt Piano"
+    }
+  ],
+  "bookIllustrations": [
+    "basket.png",
+    "beanstalk.png",
+    "bunny.png",
+    "butterfly.png",
+    "castle.png",
+    "cloud.png",
+    "clouds.png",
+    "cow.png",
+    "empty_flowerpot.png",
+    "family.png",
+    "flower.png",
+    "friendly_giant.png",
+    "goldenCrown.png",
+    "golden_goose.png",
+    "golden_harp.png",
+    "house.png",
+    "jack_boy.png",
+    "leaf.png",
+    "magic_beans.png",
+    "moon.png",
+    "musicNote.png",
+    "owl_illustrated.png",
+    "rain.png",
+    "rose.png",
+    "sparkleStar.png",
+    "star.png",
+    "sun.png",
+    "sunflower.png",
+    "wateringCan.png"
+  ],
+  "featuredStories": [
+    {
+      "bookTitle": "Little Sprouts Original Tales",
+      "title": "The Pocketful of Sunshine",
+      "moral": "",
+      "pages": [
+        {
+          "id": "l2-pocket-sunshine-1",
+          "text": "One bright morning, Pip the bunny hopped into the garden and found the warmest, goldenest patch of sunshine. 'I wish I could save some for later!' said Pip.",
+          "summary": "Pip finds a sunny patch.",
+          "theme": "garden",
+          "ambients": [
+            "driftingClouds",
+            "flutteringButterflies"
+          ],
+          "touchFeel": {
+            "id": "l2-pocket-sunshine-1-touch",
+            "spriteName": "sun",
+            "label": "Golden sunshine",
+            "reaction": "scatterSparkle",
+            "sound": "twinkle",
+            "placement": {
+              "x": 0.5,
+              "y": 0.58,
+              "scale": 1.2
+            },
+            "hint": "Tap the sunshine to make it sparkle!",
+            "imageFile": "sun.png"
+          },
+          "sceneSprites": [
+            {
+              "id": "l2-pocket-sunshine-1-bunny",
+              "spriteName": "bunny",
+              "placement": {
+                "x": 0.22,
+                "y": 0.64,
+                "scale": 0.95
+              },
+              "layer": "characters",
+              "imageFile": "bunny.png"
+            },
+            {
+              "id": "l2-pocket-sunshine-1-sunflower",
+              "spriteName": "sunflower",
+              "placement": {
+                "x": 0.78,
+                "y": 0.62,
+                "scale": 0.9
+              },
+              "layer": "characters",
+              "imageFile": "sunflower.png"
+            }
+          ]
+        },
+        {
+          "id": "l2-pocket-sunshine-2",
+          "text": "Pip scooped up the sunshine with a big leaf and tucked it into a little basket. It glowed and wiggled, as if it were giggling.",
+          "summary": "Pip scoops up sunshine.",
+          "theme": "garden",
+          "ambients": [
+            "driftingClouds",
+            "swayingGrass"
+          ],
+          "touchFeel": {
+            "id": "l2-pocket-sunshine-2-touch",
+            "spriteName": "basket",
+            "label": "Sunshine basket",
+            "reaction": "wobble",
+            "sound": "giggle",
+            "placement": {
+              "x": 0.5,
+              "y": 0.58,
+              "scale": 1.2
+            },
+            "hint": "Touch and wiggle the sunshine basket!",
+            "imageFile": "basket.png"
+          },
+          "sceneSprites": [
+            {
+              "id": "l2-pocket-sunshine-2-bunny",
+              "spriteName": "bunny",
+              "placement": {
+                "x": 0.22,
+                "y": 0.64,
+                "scale": 0.95
+              },
+              "layer": "characters",
+              "imageFile": "bunny.png"
+            },
+            {
+              "id": "l2-pocket-sunshine-2-leaf",
+              "spriteName": "leaf",
+              "placement": {
+                "x": 0.78,
+                "y": 0.6,
+                "scale": 0.85
+              },
+              "layer": "characters",
+              "imageFile": "leaf.png"
+            },
+            {
+              "id": "l2-pocket-sunshine-2-butterfly",
+              "spriteName": "butterfly",
+              "placement": {
+                "x": 0.78,
+                "y": 0.24,
+                "scale": 0.7
+              },
+              "layer": "sky",
+              "imageFile": "butterfly.png"
+            }
+          ]
+        },
+        {
+          "id": "l2-pocket-sunshine-3",
+          "text": "That evening, rain clouds rolled in and Pip's friend Owl felt chilly and sleepy. Pip opened the basket, and out poured warm, golden sunshine!",
+          "summary": "Sunshine warms chilly Owl.",
+          "theme": "garden",
+          "ambients": [
+            "fallingRain",
+            "driftingClouds"
+          ],
+          "touchFeel": {
+            "id": "l2-pocket-sunshine-3-touch",
+            "spriteName": "owl_illustrated",
+            "label": "Chilly Owl",
+            "reaction": "bounce",
+            "sound": "animal",
+            "placement": {
+              "x": 0.5,
+              "y": 0.58,
+              "scale": 1.2
+            },
+            "hint": "Tap Owl to warm up with a hop!",
+            "imageFile": "owl_illustrated.png"
+          },
+          "sceneSprites": [
+            {
+              "id": "l2-pocket-sunshine-3-bunny",
+              "spriteName": "bunny",
+              "placement": {
+                "x": 0.22,
+                "y": 0.64,
+                "scale": 0.95
+              },
+              "layer": "characters",
+              "imageFile": "bunny.png"
+            },
+            {
+              "id": "l2-pocket-sunshine-3-basket",
+              "spriteName": "basket",
+              "placement": {
+                "x": 0.78,
+                "y": 0.66,
+                "scale": 0.8
+              },
+              "layer": "characters",
+              "imageFile": "basket.png"
+            },
+            {
+              "id": "l2-pocket-sunshine-3-rain",
+              "spriteName": "rain",
+              "placement": {
+                "x": 0.22,
+                "y": 0.22,
+                "scale": 0.75
+              },
+              "layer": "sky",
+              "imageFile": "rain.png"
+            }
+          ]
+        },
+        {
+          "id": "l2-pocket-sunshine-4",
+          "text": "Owl blinked happily in the glow. 'Sunshine is even warmer when you share it,' smiled Pip, and the two friends snuggled until the stars came out.",
+          "summary": "Sharing sunshine warms friends.",
+          "theme": "night",
+          "ambients": [
+            "twinklingStars",
+            "fireflies"
+          ],
+          "touchFeel": {
+            "id": "l2-pocket-sunshine-4-touch",
+            "spriteName": "star",
+            "label": "Twinkling star",
+            "reaction": "scatterSparkle",
+            "sound": "twinkle",
+            "placement": {
+              "x": 0.5,
+              "y": 0.58,
+              "scale": 1.2
+            },
+            "hint": "Tap the star to twinkle goodnight!",
+            "imageFile": "star.png"
+          },
+          "sceneSprites": [
+            {
+              "id": "l2-pocket-sunshine-4-bunny",
+              "spriteName": "bunny",
+              "placement": {
+                "x": 0.22,
+                "y": 0.64,
+                "scale": 0.95
+              },
+              "layer": "characters",
+              "imageFile": "bunny.png"
+            },
+            {
+              "id": "l2-pocket-sunshine-4-owl_illustrated",
+              "spriteName": "owl_illustrated",
+              "placement": {
+                "x": 0.78,
+                "y": 0.62,
+                "scale": 0.9
+              },
+              "layer": "characters",
+              "imageFile": "owl_illustrated.png"
+            },
+            {
+              "id": "l2-pocket-sunshine-4-moon",
+              "spriteName": "moon",
+              "placement": {
+                "x": 0.22,
+                "y": 0.22,
+                "scale": 0.75
+              },
+              "layer": "sky",
+              "imageFile": "moon.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bookTitle": "Classic Fairy Tales",
+      "title": "Jack and the Beanstalk",
+      "moral": "",
+      "pages": [
+        {
+          "id": "l2-jack-1",
+          "text": "Jack and his mother had only one cow. Jack took the cow to market and came home with magic beans.",
+          "summary": "Jack gets magic beans!",
+          "theme": "garden",
+          "ambients": [
+            "driftingClouds"
+          ],
+          "touchFeel": {
+            "id": "l2-jack-1-touch",
+            "spriteName": "magic_beans",
+            "label": "Magic beans",
+            "reaction": "scatterSparkle",
+            "sound": "twinkle",
+            "placement": {
+              "x": 0.5,
+              "y": 0.58,
+              "scale": 1.2
+            },
+            "hint": "Touch and rub the magic beans!",
+            "imageFile": "magic_beans.png"
+          },
+          "sceneSprites": [
+            {
+              "id": "l2-jack-1-jack",
+              "spriteName": "jack_boy",
+              "placement": {
+                "x": 0.24,
+                "y": 0.62,
+                "scale": 1
+              },
+              "layer": "characters",
+              "imageFile": "jack_boy.png"
+            },
+            {
+              "id": "l2-jack-1-cow",
+              "spriteName": "cow",
+              "placement": {
+                "x": 0.78,
+                "y": 0.64,
+                "scale": 1
+              },
+              "layer": "characters",
+              "imageFile": "cow.png"
+            }
+          ]
+        },
+        {
+          "id": "l2-jack-2",
+          "text": "Mother was cross and threw the beans out the window. In the morning, a giant beanstalk grew up, up, up into the sky.",
+          "summary": "Jack climbs the tall beanstalk!",
+          "theme": "garden",
+          "ambients": [
+            "driftingClouds",
+            "swayingGrass"
+          ],
+          "touchFeel": {
+            "id": "l2-jack-2-touch",
+            "spriteName": "beanstalk",
+            "label": "Beanstalk",
+            "reaction": "growUp",
+            "sound": "whoosh",
+            "placement": {
+              "x": 0.5,
+              "y": 0.52,
+              "scale": 1.35
+            },
+            "hint": "Swipe up to grow the beanstalk!",
+            "imageFile": "beanstalk.png"
+          },
+          "sceneSprites": [
+            {
+              "id": "l2-jack-2-jack",
+              "spriteName": "jack_boy",
+              "placement": {
+                "x": 0.22,
+                "y": 0.66,
+                "scale": 1
+              },
+              "layer": "characters",
+              "imageFile": "jack_boy.png"
+            },
+            {
+              "id": "l2-jack-2-house",
+              "spriteName": "house",
+              "placement": {
+                "x": 0.78,
+                "y": 0.62,
+                "scale": 1
+              },
+              "layer": "characters",
+              "imageFile": "house.png"
+            },
+            {
+              "id": "l2-jack-2-clouds",
+              "spriteName": "clouds",
+              "placement": {
+                "x": 0.72,
+                "y": 0.22,
+                "scale": 0.8
+              },
+              "layer": "characters",
+              "imageFile": "clouds.png"
+            }
+          ]
+        },
+        {
+          "id": "l2-jack-3",
+          "text": "Jack climbed the beanstalk, higher and higher. At the top he found soft, fluffy clouds.",
+          "summary": "Up in the fluffy clouds!",
+          "theme": "garden",
+          "ambients": [
+            "driftingClouds"
+          ],
+          "touchFeel": {
+            "id": "l2-jack-3-touch",
+            "spriteName": "clouds",
+            "label": "Clouds",
+            "reaction": "wobble",
+            "sound": "whoosh",
+            "placement": {
+              "x": 0.5,
+              "y": 0.42,
+              "scale": 1.2
+            },
+            "hint": "Touch and wiggle the clouds!",
+            "imageFile": "clouds.png"
+          },
+          "sceneSprites": [
+            {
+              "id": "l2-jack-3-jack",
+              "spriteName": "jack_boy",
+              "placement": {
+                "x": 0.24,
+                "y": 0.64,
+                "scale": 1
+              },
+              "layer": "characters",
+              "imageFile": "jack_boy.png"
+            },
+            {
+              "id": "l2-jack-3-stalk",
+              "spriteName": "beanstalk",
+              "placement": {
+                "x": 0.78,
+                "y": 0.58,
+                "scale": 1.15
+              },
+              "layer": "characters",
+              "imageFile": "beanstalk.png"
+            },
+            {
+              "id": "l2-jack-3-cloud",
+              "spriteName": "cloud",
+              "placement": {
+                "x": 0.7,
+                "y": 0.24,
+                "scale": 0.75
+              },
+              "layer": "characters",
+              "imageFile": "cloud.png"
+            }
+          ]
+        },
+        {
+          "id": "l2-jack-4",
+          "text": "Above the clouds stood a giant's castle. A golden goose lived there, and it laid shiny golden eggs.",
+          "summary": "A golden goose lays eggs!",
+          "theme": "castle",
+          "ambients": [
+            "driftingClouds"
+          ],
+          "touchFeel": {
+            "id": "l2-jack-4-touch",
+            "spriteName": "golden_goose",
+            "label": "Golden goose",
+            "reaction": "bounce",
+            "sound": "giggle",
+            "placement": {
+              "x": 0.5,
+              "y": 0.58,
+              "scale": 1.2
+            },
+            "hint": "Tap the golden goose!",
+            "imageFile": "golden_goose.png"
+          },
+          "sceneSprites": [
+            {
+              "id": "l2-jack-4-castle",
+              "spriteName": "castle",
+              "placement": {
+                "x": 0.24,
+                "y": 0.58,
+                "scale": 1
+              },
+              "layer": "characters",
+              "imageFile": "castle.png"
+            },
+            {
+              "id": "l2-jack-4-giant",
+              "spriteName": "friendly_giant",
+              "placement": {
+                "x": 0.78,
+                "y": 0.56,
+                "scale": 1.1
+              },
+              "layer": "characters",
+              "imageFile": "friendly_giant.png"
+            }
+          ]
+        },
+        {
+          "id": "l2-jack-5",
+          "text": "Jack found a golden harp that sang a sweet song. Plink, plink, played the harp.",
+          "summary": "The golden harp sings!",
+          "theme": "castle",
+          "ambients": [
+            "twinklingStars"
+          ],
+          "touchFeel": {
+            "id": "l2-jack-5-touch",
+            "spriteName": "golden_harp",
+            "label": "Golden harp",
+            "reaction": "strum",
+            "sound": "twinkle",
+            "placement": {
+              "x": 0.5,
+              "y": 0.58,
+              "scale": 1.2
+            },
+            "hint": "Drag across the harp strings!",
+            "imageFile": "golden_harp.png"
+          },
+          "sceneSprites": [
+            {
+              "id": "l2-jack-5-note",
+              "spriteName": "musicNote",
+              "placement": {
+                "x": 0.24,
+                "y": 0.4,
+                "scale": 1
+              },
+              "layer": "characters",
+              "imageFile": "musicNote.png"
+            },
+            {
+              "id": "l2-jack-5-star",
+              "spriteName": "sparkleStar",
+              "placement": {
+                "x": 0.78,
+                "y": 0.36,
+                "scale": 1
+              },
+              "layer": "characters",
+              "imageFile": "sparkleStar.png"
+            }
+          ]
+        },
+        {
+          "id": "l2-jack-6",
+          "text": "Jack climbed back down the beanstalk and ran home. Mother hugged him, and they were happy and safe.",
+          "summary": "Jack is happy at home!",
+          "theme": "garden",
+          "ambients": [
+            "driftingClouds",
+            "swayingGrass"
+          ],
+          "touchFeel": {
+            "id": "l2-jack-6-touch",
+            "spriteName": "house",
+            "label": "House",
+            "reaction": "bounce",
+            "sound": "chime",
+            "placement": {
+              "x": 0.5,
+              "y": 0.58,
+              "scale": 1.2
+            },
+            "hint": "Tap the cozy house!",
+            "imageFile": "house.png"
+          },
+          "sceneSprites": [
+            {
+              "id": "l2-jack-6-jack",
+              "spriteName": "jack_boy",
+              "placement": {
+                "x": 0.22,
+                "y": 0.64,
+                "scale": 1
+              },
+              "layer": "characters",
+              "imageFile": "jack_boy.png"
+            },
+            {
+              "id": "l2-jack-6-family",
+              "spriteName": "family",
+              "placement": {
+                "x": 0.78,
+                "y": 0.62,
+                "scale": 1
+              },
+              "layer": "characters",
+              "imageFile": "family.png"
+            },
+            {
+              "id": "l2-jack-6-stalk",
+              "spriteName": "beanstalk",
+              "placement": {
+                "x": 0.5,
+                "y": 0.28,
+                "scale": 0.7
+              },
+              "layer": "characters",
+              "imageFile": "beanstalk.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "bookTitle": "Honesty & Keeping Promises",
+      "title": "The Emperor's Empty Flowerpot",
+      "moral": "",
+      "pages": [
+        {
+          "id": "l2-empty-flowerpot-1",
+          "text": "A wise emperor gave every child a flower seed and said, 'Care for it well, and bring your pot next spring.'",
+          "summary": "Every child gets a seed.",
+          "theme": "castle",
+          "ambients": [
+            "driftingClouds"
+          ],
+          "touchFeel": {
+            "id": "l2-empty-flowerpot-1-touch",
+            "spriteName": "goldenCrown",
+            "label": "Emperor's crown",
+            "reaction": "scatterSparkle",
+            "sound": "chime",
+            "placement": {
+              "x": 0.5,
+              "y": 0.58,
+              "scale": 1.2
+            },
+            "hint": "Tap the golden crown!",
+            "imageFile": "goldenCrown.png"
+          },
+          "sceneSprites": [
+            {
+              "id": "l2-empty-flowerpot-1-castle",
+              "spriteName": "castle",
+              "placement": {
+                "x": 0.22,
+                "y": 0.58,
+                "scale": 0.9
+              },
+              "layer": "characters",
+              "imageFile": "castle.png"
+            },
+            {
+              "id": "l2-empty-flowerpot-1-pot",
+              "spriteName": "empty_flowerpot",
+              "placement": {
+                "x": 0.78,
+                "y": 0.64,
+                "scale": 0.85
+              },
+              "layer": "characters",
+              "imageFile": "empty_flowerpot.png"
+            }
+          ]
+        },
+        {
+          "id": "l2-empty-flowerpot-2",
+          "text": "Little Ping watered his terracotta pot with love every single day, yet week after week nothing sprouted.",
+          "summary": "Ping waters with patient love.",
+          "theme": "garden",
+          "ambients": [
+            "swayingGrass"
+          ],
+          "touchFeel": {
+            "id": "l2-empty-flowerpot-2-touch",
+            "spriteName": "wateringCan",
+            "label": "Ping's watering can",
+            "reaction": "splash",
+            "sound": "splash",
+            "placement": {
+              "x": 0.5,
+              "y": 0.58,
+              "scale": 1.2
+            },
+            "hint": "Tap to water Ping's pot!",
+            "imageFile": "wateringCan.png"
+          },
+          "sceneSprites": [
+            {
+              "id": "l2-empty-flowerpot-2-pot",
+              "spriteName": "empty_flowerpot",
+              "placement": {
+                "x": 0.22,
+                "y": 0.64,
+                "scale": 0.9
+              },
+              "layer": "characters",
+              "imageFile": "empty_flowerpot.png"
+            },
+            {
+              "id": "l2-empty-flowerpot-2-sun",
+              "spriteName": "sun",
+              "placement": {
+                "x": 0.78,
+                "y": 0.24,
+                "scale": 0.8
+              },
+              "layer": "sky",
+              "imageFile": "sun.png"
+            }
+          ]
+        },
+        {
+          "id": "l2-empty-flowerpot-3",
+          "text": "At the palace, other pots overflowed with blooms, yet Ping bravely carried his empty pot and said, 'I tried my best, and nothing grew.'",
+          "summary": "Ping tells the honest truth!",
+          "theme": "castle",
+          "ambients": [
+            "driftingClouds"
+          ],
+          "touchFeel": {
+            "id": "l2-empty-flowerpot-3-touch",
+            "spriteName": "empty_flowerpot",
+            "label": "Honest empty pot",
+            "reaction": "bounce",
+            "sound": "pop",
+            "placement": {
+              "x": 0.5,
+              "y": 0.58,
+              "scale": 1.2
+            },
+            "hint": "Tap Ping's honest pot!",
+            "imageFile": "empty_flowerpot.png"
+          },
+          "sceneSprites": [
+            {
+              "id": "l2-empty-flowerpot-3-flower",
+              "spriteName": "flower",
+              "placement": {
+                "x": 0.22,
+                "y": 0.64,
+                "scale": 0.85
+              },
+              "layer": "characters",
+              "imageFile": "flower.png"
+            },
+            {
+              "id": "l2-empty-flowerpot-3-rose",
+              "spriteName": "rose",
+              "placement": {
+                "x": 0.78,
+                "y": 0.64,
+                "scale": 0.85
+              },
+              "layer": "characters",
+              "imageFile": "rose.png"
+            }
+          ]
+        },
+        {
+          "id": "l2-empty-flowerpot-4",
+          "text": "The emperor beamed! 'All the seeds were cooked and could never grow\u2014only Ping was truthful!' Honesty won the crown.",
+          "summary": "Honesty wins the brightest crown!",
+          "theme": "castle",
+          "ambients": [
+            "flutteringButterflies",
+            "driftingClouds"
+          ],
+          "touchFeel": {
+            "id": "l2-empty-flowerpot-4-touch",
+            "spriteName": "goldenCrown",
+            "label": "Crown of honesty",
+            "reaction": "scatterSparkle",
+            "sound": "twinkle",
+            "placement": {
+              "x": 0.5,
+              "y": 0.58,
+              "scale": 1.2
+            },
+            "hint": "Tap to cheer honest Ping!",
+            "imageFile": "goldenCrown.png"
+          },
+          "sceneSprites": [
+            {
+              "id": "l2-empty-flowerpot-4-pot",
+              "spriteName": "empty_flowerpot",
+              "placement": {
+                "x": 0.22,
+                "y": 0.64,
+                "scale": 0.85
+              },
+              "layer": "characters",
+              "imageFile": "empty_flowerpot.png"
+            },
+            {
+              "id": "l2-empty-flowerpot-4-star",
+              "spriteName": "sparkleStar",
+              "placement": {
+                "x": 0.78,
+                "y": 0.26,
+                "scale": 0.8
+              },
+              "layer": "sky",
+              "imageFile": "sparkleStar.png"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
