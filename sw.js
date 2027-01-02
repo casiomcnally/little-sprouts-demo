@@ -1,4 +1,4 @@
-const CACHE = 'little-sprouts-v3'
+const CACHE = 'little-sprouts-v4'
 const PRECACHE = [
   '/',
   '/index.html',
